@@ -1,6 +1,6 @@
 {
-  "last_race": "2026-11-22",
-  "starts": 25481,
+  "last_race": "2026-11-29",
+  "starts": 25503,
   "backtest_years": [
     2014,
     2015,
@@ -17,39 +17,39 @@
     2026
   ],
   "explain_thresholds": {
-    "car_big": 0.04566835231143371,
-    "rival_easy": 0.04110985328467909,
-    "rival_tough": -0.0070628322226107265
+    "car_big": 0.046039151732307104,
+    "rival_easy": 0.04110644332425828,
+    "rival_tough": -0.007072958228774073
   },
   "data_version": 2,
   "backtest": [
     {
       "model": "model (after qualifying)",
-      "races": 273,
-      "spearman": 0.664,
-      "mae": 3.371,
-      "winner_hit": 0.549
+      "races": 274,
+      "spearman": 0.665,
+      "mae": 3.367,
+      "winner_hit": 0.551
     },
     {
       "model": "baseline: grid order",
-      "races": 273,
-      "spearman": 0.642,
-      "mae": 3.468,
-      "winner_hit": 0.557
+      "races": 274,
+      "spearman": 0.643,
+      "mae": 3.464,
+      "winner_hit": 0.555
     },
     {
       "model": "baseline: recent form",
-      "races": 273,
-      "spearman": 0.62,
-      "mae": 3.705,
-      "winner_hit": 0.421
+      "races": 274,
+      "spearman": 0.621,
+      "mae": 3.699,
+      "winner_hit": 0.423
     },
     {
       "model": "model (before qualifying)",
-      "races": 273,
-      "spearman": 0.62,
-      "mae": 3.674,
-      "winner_hit": 0.447
+      "races": 274,
+      "spearman": 0.621,
+      "mae": 3.669,
+      "winner_hit": 0.445
     }
   ]
 }
