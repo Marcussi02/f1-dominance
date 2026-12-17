@@ -156,7 +156,12 @@ def test_circuit_types():
 
 
 # ------------------------------------------------------------------- explain
-from f1model.metrics.explain import describe, driver_share, season_factors, summarise_window  # noqa: E402
+from f1model.metrics.explain import (  # noqa: E402
+    describe,
+    driver_share,
+    season_factors,
+    summarise_window,
+)
 
 THR = {"car_big": 0.05, "rival_easy": 0.04, "rival_tough": -0.01}
 

@@ -146,7 +146,7 @@ class TrackModel:
         self.win = make_pipeline(*prep(), LogisticRegression(max_iter=1000))
         self.pod = make_pipeline(*prep(), LogisticRegression(max_iter=1000))
 
-    def fit(self, df: pd.DataFrame) -> "TrackModel":
+    def fit(self, df: pd.DataFrame) -> TrackModel:
         train = df.loc[df["race_pct"].notna()]
         X = train[self.features]
         self.reg.fit(X, train["race_pct"])

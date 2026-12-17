@@ -18,7 +18,12 @@ from f1model.metrics.dominance import dominance_table
 from f1model.metrics.explain import load_regulations, season_factors, thresholds
 from f1model.models.rating import fit_ratings, peak_window
 from f1model.models.track import (
-    PRE_FEATURES, TRACK_TYPES, TrackModel, build_circuit_types, build_features, upcoming_entries,
+    PRE_FEATURES,
+    TRACK_TYPES,
+    TrackModel,
+    build_circuit_types,
+    build_features,
+    upcoming_entries,
 )
 
 OUT_DIR = DATA_DIR / "out"
